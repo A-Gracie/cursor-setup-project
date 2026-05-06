@@ -1,4 +1,4 @@
-# cursor-setup-project
+# cursor-setup-project- ONIBUDO KEHINDE
 
 ## Objective
 The goal of this project was to set up a development environment using Cursor IDE, integrate it with GitHub, and explore AI-powered extensions. This project demonstrates my ability to learn new tools quickly, troubleshoot setup challenges, and document the process clearly.

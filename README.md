@@ -26,9 +26,8 @@ The goal of this project was to set up a development environment using Cursor ID
 
 ## Challenges Faced
 
-### 1. Understanding GitHub Permissions
-While connecting Cursor to GitHub, I initially thought the “Save” button was not working.  
-After reviewing the setup, I realized that permissions had already been granted, and no further action was required.
+### 1. GitHub Integration Issue (Save Button Not Working)
+While connecting Cursor to GitHub, I encountered an issue where the “Save” button was not clickable during setup.
 
 ---
 
@@ -48,13 +47,30 @@ This created confusion because some options required billing or advanced configu
 - I analyzed each login option to understand their requirements
 - I sought guidance when necessary and used screenshots to clearly communicate the issues I encountered
 - Instead of getting stuck, I continued progressing with other parts of the setup
+- I had to troubleshoot the integration process more deeply.
+- I downloaded and installed Git on my system, then logged into Cursor Web to access the integration settings. Inside the integration section, I found GitHub, clicked on Connect, and was redirected to my GitHub profile.
+
+From there:
+
+- I selected “Applications”
+- I found Cursor listed as an authorized app
+- I clicked Configure
+- A verification/code was sent to my Cursor session via GitHub
+- I used the code to complete the authentication process
+
+After this, I was able to successfully click Save, and my GitHub account was fully linked to Cursor.
+
+---
+
+### 3. GitHub App Installation Success
+
+I was also able to successfully install the GitHub application and complete the linking process properly. This strengthened my understanding of how third-party developer tools integrate with GitHub authentication systems.
 
 ---
 
 ## What Worked Well
 
 - Codex extension login was smooth and completed without issues
-- GitHub repository creation and integration worked successfully
 - Cursor IDE interface was easy to navigate after initial setup
 
 ---
